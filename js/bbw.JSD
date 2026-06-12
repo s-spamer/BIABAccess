@@ -1,0 +1,461 @@
+:script ScriptFileName
+:SearchRank 1
+
+:function IsPlaying
+:Returns int No Return Description
+:SearchRank 1
+
+:function FocusChangedEvent
+:SearchRank 1
+
+:function GetChordSheetWindow
+:Returns handle No Return Description
+:SearchRank 1
+
+:function GetCurrentStyleMenu
+:SearchRank 1
+
+:script ControlRightArrow
+:SearchRank 1
+
+:script ControlLeftArrow
+:SearchRank 1
+
+:function BrailleOutput
+:SearchRank 1
+
+:function GetBeatTime
+:Returns string No Return Description
+:SearchRank 1
+
+:function Tab
+:SearchRank 1
+
+:script NextNoteWithTimeAndChords
+:SearchRank 1
+
+:script PriorNoteWithTimeAndChords
+:SearchRank 1
+
+:function GetEndingTimeForSelection
+:Returns string No Return Description
+:SearchRank 1
+
+:script SaySelectionRight
+:SearchRank 1
+
+:script SaySelectionLeft
+:SearchRank 1
+
+:script F10Loop
+:SearchRank 1
+
+:script JAWSHome
+:SearchRank 1
+
+:script JAWSEnd
+:SearchRank 1
+
+:script SayNextLine
+:SearchRank 1
+
+:script SayPriorLine
+:SearchRank 1
+
+:script NextBarSimple
+:SearchRank 1
+
+:script PriorBarSimple
+:SearchRank 1
+
+:function SayMemo
+:SearchRank 1
+
+:function SayTimeAndChord
+:SearchRank 1
+
+:function SayAndSpellTimeAndChord
+:SearchRank 1
+
+:script ChordProperties
+:SearchRank 1
+
+:script PriorSpeakWhilePlayingVerbosity
+:SearchRank 1
+
+:script NextSpeakWhilePlayingVerbosity
+:SearchRank 1
+
+:script SayLastHint
+:SearchRank 1
+
+:function GetSongName
+:Returns string No Return Description
+:SearchRank 1
+
+:function GetSongBPM
+:Returns string No Return Description
+:SearchRank 1
+
+:function GetTextColorAtPoint
+:Returns string No Return Description
+:SearchRank 1
+
+:script ControlW
+:SearchRank 1
+
+:script AltW
+:SearchRank 1
+
+:script AltShiftL
+:SearchRank 1
+
+:script ControlShiftJ
+:SearchRank 1
+
+:script ControlShiftL
+:SearchRank 1
+
+:script ControlShiftG
+:SearchRank 1
+
+:script ControlShiftN
+:SearchRank 1
+
+:script ControlShiftA
+:SearchRank 1
+
+:script ControlShiftM
+:SearchRank 1
+
+:script ControlShiftB
+:SearchRank 1
+
+:function GetFreeSplitterFirstLocation
+:Returns handle No Return Description
+:SearchRank 1
+
+:function MoveCursorToControl
+:SearchRank 1
+
+:script AltLeftArrow
+:SearchRank 1
+
+:script AltRightArrow
+:SearchRank 1
+
+:function NextBandChordWindowControl
+:SearchRank 1
+
+:function GetNotationStandardModeButton
+:Returns handle No Return Description
+:SearchRank 1
+
+:function GetPracticePlayButton
+:Returns handle No Return Description
+:SearchRank 1
+
+:function GetACWEqualizeButton
+:Returns handle No Return Description
+:SearchRank 1
+
+:function SayACWCheckboxStatus
+:SearchRank 1
+
+:script ControlAltLeftArrow
+:SearchRank 1
+
+:script ControlAltRightArrow
+:SearchRank 1
+
+:function ReviewChordsLyricsBuffer
+:SearchRank 1
+
+:function GetPickerPlayButton
+:Returns handle No Return Description
+:SearchRank 1
+
+:function NextPickerControl
+:SearchRank 1
+
+:script AltShiftUpArrow
+:SearchRank 1
+
+:script AltShiftDownArrow
+:SearchRank 1
+
+:function NextScriptHelp
+:SearchRank 1
+
+:script AltShiftLeftArrow
+:SearchRank 1
+
+:script AltShiftRightArrow
+:SearchRank 1
+
+:script AltEnter
+:SearchRank 1
+
+:script ControlAltEnter
+:SearchRank 1
+
+:script AltShiftEnter
+:SearchRank 1
+
+:script Alt1
+:SearchRank 1
+
+:function SayPartMuteStatus
+:SearchRank 1
+
+:script Alt2
+:SearchRank 1
+
+:script Alt3
+:SearchRank 1
+
+:script Alt4
+:SearchRank 1
+
+:script Alt5
+:SearchRank 1
+
+:script Alt6
+:SearchRank 1
+
+:script Alt7
+:SearchRank 1
+
+:script Alt8
+:SearchRank 1
+
+:script Alt9
+:SearchRank 1
+
+:function SaySelectedPart
+:SearchRank 1
+
+:script Control1
+:SearchRank 1
+
+:script Control2
+:SearchRank 1
+
+:script Control3
+:SearchRank 1
+
+:script Control4
+:SearchRank 1
+
+:script Control5
+:SearchRank 1
+
+:script Control6
+:SearchRank 1
+
+:script Control7
+:SearchRank 1
+
+:script Control8
+:SearchRank 1
+
+:script Control9
+:SearchRank 1
+
+:function SayWindowLocationAndPosition
+:SearchRank 1
+
+:function SaySelectedTimeAndChords
+:SearchRank 1
+
+:script SayWindowLocation
+:SearchRank 1
+
+:function SongTitle
+:SearchRank 1
+
+:function GetEventListWindow
+:Returns handle No Return Description
+:SearchRank 1
+
+:function IsSongPicker
+:Returns int No Return Description
+:SearchRank 1
+
+:function GetSelectedPartVolumeValue
+:Returns string No Return Description
+:SearchRank 1
+
+:function SaySelectedPartVolPanRev
+:SearchRank 1
+
+:script ControlShiftQ
+:SearchRank 1
+
+:script ControlShiftW
+:SearchRank 1
+
+:script ControlShiftE
+:SearchRank 1
+
+:script ControlShiftR
+:SearchRank 1
+
+:script ControlShiftT
+:SearchRank 1
+
+:script ControlShiftY
+:SearchRank 1
+
+:function GetLeadSheetTrackSelector
+:Returns handle No Return Description
+:SearchRank 1
+
+:function NextLeadSheetWindowControl
+:SearchRank 1
+
+:script SwitchJawsDriver
+:SearchRank 1
+
+:script Test
+:SearchRank 1
+
+:function IsACW
+:Returns int No Return Description
+:SearchRank 1
+
+:function GetStartingCordForSelection
+:Returns string No Return Description
+:SearchRank 1
+
+:script SayWindowTitle
+:SearchRank 1
+
+:function RenameSongTitle
+:SearchRank 1
+
+:function BandChordToNotationWindow
+:SearchRank 1
+
+:function WindowOptions
+:SearchRank 1
+
+:function GetBarNewApproach
+:Returns string No Return Description
+:SearchRank 1
+
+:function MoveCursorBackToPreviousControl
+:SearchRank 1
+
+:script ShiftLeftArrow
+:SearchRank 1
+
+:function HelpTopic26A
+:SearchRank 1
+
+:script JAWSKeyF1
+:SearchRank 1
+
+:script Speaklocation
+:SearchRank 1
+
+:script Test5
+:SearchRank 1
+
+:function IsTrackRadioMutedParts
+:Returns int No Return Description
+:SearchRank 1
+
+:function IsRecommendedScreenResolution
+:Returns int
+:SearchRank 1
+
+:script Test4
+:SearchRank 1
+
+:function EnableTrackRadioHighlight
+:SearchRank 1
+
+:function GetBarNumber
+:Returns string No Return Description
+:SearchRank 1
+
+:function GetTrackRadioMutedParts
+:Returns string No Return Description
+:SearchRank 1
+
+:function TestPress
+:SearchRank 1
+
+:function GetAndFocusInChordSheetWindow
+:SearchRank 1
+
+:function IsTrackRadio1
+:Returns int No Return Description
+:SearchRank 1
+
+:script NextNote
+:SearchRank 1
+
+:function PageDownWithTimeAndChords
+:SearchRank 1
+
+:function Testicles
+:SearchRank 1
+
+:script DisableTrace
+:SearchRank 1
+
+:function GetSongTitle
+:Returns string No Return Description
+:SearchRank 1
+
+:script HotKeyHelp
+:SearchRank 1
+
+:script PriorNote
+:SearchRank 1
+
+:script EnableTrace
+:SearchRank 1
+
+:function MutePart3
+:SearchRank 1
+
+:function SayCurrentVisualTransoseValue
+:SearchRank 1
+
+:function MixerTest
+:Returns handle No Return Description
+:SearchRank 1
+:Category Cursor
+
+:function TestAlt1Key
+:SearchRank 1
+
+:script ShiftRightArrow
+:SearchRank 1
+
+:script xxx
+:SearchRank 1
+
+:function RetryGetSelectedText
+:SearchRank 1
+
+:script Test3
+:SearchRank 1
+
+:function GetSelectedPartForMixerControls
+:Returns string No Return Description
+:SearchRank 1
+
+:function GetPartType
+:Returns string No Return Description
+:SearchRank 1
+
+:function StylePickerEditStyleName
+:SearchRank 1
+
+:script Test2
+:SearchRank 1
+

@@ -1,0 +1,11 @@
+[Speech]
+SpeakWhilePlaying=1
+SpeakEventListOptions=1
+[Braille]
+BrailleMessages=1
+[OSM]
+IncludeGraphics=1
+[Highlight Colors]
+255253201/AnyColor=1
+[options]
+Punctuation=2
