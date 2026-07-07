@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<title>Welcome To The BIAB Access 2026 Help</title>
+</head>
+<body>
+<h1>*BIABAccess Notes, (important).</h1>
+<p>The BIAB 2026 Access scripts objective is to allow you to navigate specific windows and controls that are inaccessible or hard to access, while simultaneously freeing up all of Band in a Box&#x27;s comprehensive keystrokes. This results with not many keystrokes to learn in order to navigate and access these supported windows, controls and areas of the program.</p>
+<p>However, it is important to note that it does not give feedback on default BIAB key presses or interfere with the vast majority of Band in a Box&#x27;s existing keystrokes, it is designed to work alongside them. Therefore, you are still required to learn the program and what keystrokes are necessary to work with to achieve specific tasks. Also, the scripts do not currently give access to every part of Band in a Box, simply because of the vast amount of windows, dialogs and controls in the program. It is hoped further accessibility will be added, but this will depend on how viable gaining access to these untouched areas is when evaluated.</p>
+<p>All BIABAccess supported keystrokes, windows, controls and areas of Band in a Box will be available via this help system, alongside the official programs keystroke guide. So, it&#x27;s important to understand, anything not mentioned here within the BIABAccess help topics is currently not supported by these scripts, although other areas could be relatively accessible. For example, many dialogs in Band in a Box 2026 work fine, but others do not. In cases where controls didn&#x27;t work as expected, the scripts helped things along by adding specific code in order to make the controls speak correctly, but this is not regarded as supporting any particular dialog...it is just fixing an area so normal behaviour is maintained.</p>
+<p>An important aspect to note is the screen resolution you have on your computer. With limited testing, it&#x27;s been determined that running a minimum screen resolution of 1920X1080 will give you the best results when interacting with BIAB&#x27;s UI. Lower screen resolutions may introduce some controls being collapsed and compacted in order to maintain a clean UI. Therefore, be aware of possible issues when accessing controls if you run a lower screen resolution lower than the recommended 1920X1080.</p>
+<p>After installing the BIABAccess scripts, you are required to perform 2 manual operations to make sure all configuration is applied that the scripts need. So, follow the below steps to get up and running.</p>
+<p>1. Selecting the BIABAccess scheme.</p>
+<p>After launching Band in a Box 2026:</p>
+<p>A. Press control plus E to open the preferences, you should be on &quot;Display&quot;, press enter to open</p>
+<p>B. Tab once to &quot;Load scheme&quot; and press enter to open this menu.</p>
+<p>C. Arrow down to &quot;BIABAccess&quot; and press enter to select it, the menu will close.</p>
+<p>D. Shift tab back to &quot;OK&quot; and press enter, you will be back at the main preferences.</p>
+<p>E. Finally, shift tab back again to the &quot;OK&quot; button and press enter.</p>
+<p>You have now set the needed scheme to use with the scripts.</p>
+<p>2. Setting hint times.</p>
+<p>Setting hints allow the scripts to detect and read control hints with specific timings that give the best access to the text. So, to amend these timings, take the following steps:</p>
+<p>A. Press control plus E to open the preferences.</p>
+<p>B. Shift tab back to &quot;Text Hints Delay (before hint)&quot; Edit and change this to 50.</p>
+<p>C. Tab once to &quot;Text Hints Show hints for&quot; and change this to 1000.</p>
+<p>D. Finally, tab to &quot;OK&quot; and press enter.</p>
+<p>All the needed configuration has now been done.</p>
+<p>Key Concepts When Using The BIABAccess Scripts.</p>
+<p>As mentioned above, the BIABAccess scripts have been designed to work alongside existing Ban in a Box default keystrokes, allowing for normal usage of the program, while giving specific accessibility to features via this design approach. This way, you can be sure that you&#x27;re free to work with Band in a Box, follow tutorials, and work with the default keystrokes, while still being able to navigate the UI and access the controls needed in specific situations. With that in mind, here&#x27;s an explaination of the navigation and control activation approach.</p>
+<p>1. Use control plus alt plus the left/right arrow keys to cycle around all supported windows you can open/close.</p>
+<p>2. Press control plus alt plus enter to open/close the selected option via the method above.</p>
+<p>Note: Where applicable, any default keystroke you can use to achieve the same thing will be spoken. E.g. When the &quot;Notation Window&quot; is selected, it will announce the name along with the keystroke you can use.</p>
+<p>So, pressing control plus alt plus enter when the &quot;Notation Window&quot; is selected will open it, but also pressing control plus W will do the same thing.</p>
+<p>3. Use alt plus the left/right arrow keys to cycle around all supported controls within the current window.</p>
+<p>4. Press Alt plus enter to activate the selected option via the method above.</p>
+<p>Note: Where applicable, any default keystroke you can use to achieve the same thing will be spoken. E.g. When &quot;chord options&quot;is selected in the Band/Chord windo, it will announce the name along with the keystroke you can use.</p>
+<p>So, pressing alt plus enter when &quot;chord options&quot; is selected will open it, but also pressing alt plus F5 will do the same thing.</p>
+<p>5. Press alt plus down arrow to speak the hint for a selected control after selecting  it with alt plus left/right arrow keys.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Also, hints are available on most controls within dialogs. So, alt plus down arrow is regarded as a global control for you to utilise.</p>
+<p>6. Use Alt plus shift plus the left/right arrow keys to cycle around all help topics.</p>
+<p>7. Press Alt plus shift plus enter once to speak that help topic selected via the above method, press twice to copy it into the virtual buffer for closer inspection.</p>
+<h2>1. Band/Chord Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Note: This is the main window in which you are recommended to work in, as it&#x27;s where we can navigate the chord sheet, have auto speaking of chords, access all parts and much more.</p>
+<p>So, in cases when you navigate away from this location to work in other windows, it&#x27;s highly recommended to return back to it after you&#x27;ve finished</p>
+<p>Jaws key plus T=Press once for your current window location, twice for the currently selected bars/chords and 3 times for song/style information.</p>
+<p>Alt plus up arrow=Press once to speak current position and chord, press twice to spell the current chord phonetically.</p>
+<p>Right arrow or tab=move to next half bar.</p>
+<p>Left arrow or shift plus tab=move to prior half bar.</p>
+<p>Up arrow=move backwards through bars by larger increments.</p>
+<p>Down arrow=move forwards through bars by larger increments.</p>
+<p>Home=move to the beginning.</p>
+<p>End=move to the last visible bar on the chord sheet.</p>
+<p>Shift plus right arrow=select to next bar.</p>
+<p>Shift plus left arrow=unselect to prior bar.</p>
+<p>Jaws key plus T twice=speak the time and chord selection.</p>
+<p>Note: All selection is removed when resuming normal navigation.</p>
+<p>Control plus alt plus left=cycle backwards through supported windows.</p>
+<p>Control plus alt plus right=cycle forwards through supported windows.</p>
+<p>Control plus alt plus enter=open the currently selected window.</p>
+<p>Note: As well as being able to open the supported windows above, you can also use the following keystrokes:</p>
+<p>Control plus shift plus M=Toggle between the Floating Mixer window and Band/Chord window.</p>
+<p>Alt plus shift plus L=Toggle between the Practice window and Band/Chord window.</p>
+<p>Control plus shift plus L=Toggle between the Big Lyrics window and Band/Chord window.</p>
+<p>Control plus W=Toggle between the Notation window and Band/Chord window.</p>
+<p>Control plus shift plus A=Toggle between the Audio window and Band/Chord window.</p>
+<p>Alt plus W=Toggle between the Lead Sheet window and Band/Chord window.</p>
+<p>Control plus alt plus up arrow=cycle backwards through what information you hear when playing. E.g. time and chords, chords only, no speaking etc.</p>
+<p>Control plus alt plus down arrow=cycle forwards through what information you hear when playing. E.g. time and chords, chords only, no speaking etc.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control. E.g. activate the control, open the dialog, menu, toggle the state of a control etc.</p>
+<p>Alt plus page up=move to prior bar number.</p>
+<p>Alt plus page down=move to next bar number.</p>
+<p>Note: The above 2 keystrokes, (alt plus page up/down), move you specifically to the bar numbers on the visible chord sheet. This is to allow you to access the right click menu for bars in order to perform dedicated actions for any particular bar. For example:</p>
+<p>When cycling through controls in the Band/Chord window, you have an option to open the right click menu for a bar that contains a chord. However, there will be occasions that you want a dedicated action to occur at a poisition where no chord is present. In such a case, the scripts are unable to locate this bar. So, you can use the above keystrokes to navigate to that bar to perform that action.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Control plus 1=announce the currently selected part.</p>
+<p>Control plus 2=Select the master track.</p>
+<p>Note: the following control plus 3 through to 9 keystrokes also announce&#x27;s the current track type, e.g. if it&#x27;s midi, a real track, audio, if it&#x27;s disabled  etc.</p>
+<p>Control plus 3=select part 1, default bass).</p>
+<p>Control plus 4=select part 2, default piano).</p>
+<p>Control plus 5=select part 3, default drums).</p>
+<p>Control plus 6=select part 4, default guitar).</p>
+<p>Control plus 7=select part 5, default strings).</p>
+<p>Control plus 8=select part 6, default melodist).</p>
+<p>Control plus 9=select part 7, default soloist).</p>
+<p>Alt plus 1=toggle solo of the currently selected part. E.g. if part 1 is selected, (bass), pressing alt plus 1 will solo/unsolo this part. No status feedback available.</p>
+<p>Alt plus 2=toggle mute on/off for the master track.</p>
+<p>Alt plus 3=toggle mute on/off for part 1.</p>
+<p>Alt plus 4=toggle mute on/off for part 2.</p>
+<p>Alt plus 5=toggle mute on/off for part 3.</p>
+<p>Alt plus 6=toggle mute on/off for part 4.</p>
+<p>Alt plus 7=toggle mute on/off for part 5.</p>
+<p>Alt plus 8=toggle mute on/off for part 6.</p>
+<p>Alt plus 9=toggle mute on/off for part 7.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>2. Floating Mixer Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Control plus shift plus M, orControl plus alt plus left/right arrow, followed by control plus shift plus enter=Return back to the Band/Chord window.</p>
+<p>Control plus shift plus Q=decrease the selected parts volume by 5.</p>
+<p>Control plus shift plus W=Increase the selected parts volume by 5.</p>
+<p>Control plus shift plus E=decrease the selected parts pan by 5.</p>
+<p>Control plus shift plus R=Increase the selected parts pan by 5.</p>
+<p>Control plus shift plus T=decrease the selected parts reverb by 5.</p>
+<p>Control plus shift plus Y=Increase the selected parts reverb by 5.</p>
+<p>Control plus shift plus alt plus R=Set the selected parts volume.</p>
+<p>Note: the following control plus 1 through to 9 keystrokes also announce&#x27;s the current track type, e.g. if it&#x27;s midi, a real track, audio, if it&#x27;s disabled  etc.</p>
+<p>Control plus 3=select part 1, default bass).</p>
+<p>Control plus 4=select part 2, default piano).</p>
+<p>Control plus 5=select part 3, default drums).</p>
+<p>Control plus 6=select part 4, default guitar).</p>
+<p>Control plus 7=select part 5, default strings).</p>
+<p>Control plus 8=select part 6, default melodist).</p>
+<p>Control plus 9=select part 7, default soloist).</p>
+<p>Alt plus 1=toggle solo of the currently selected part. E.g. if part 1 is selected, (bass), pressing alt plus 1 will solo/unsolo this part. No status feedback available.</p>
+<p>Alt plus 2=toggle mute on/off for the master track.</p>
+<p>Alt plus 3=toggle mute on/off for part 1.</p>
+<p>Alt plus 4=toggle mute on/off for part 2.</p>
+<p>Alt plus 5=toggle mute on/off for part 3.</p>
+<p>Alt plus 6=toggle mute on/off for part 4.</p>
+<p>Alt plus 7=toggle mute on/off for part 5.</p>
+<p>Alt plus 8=toggle mute on/off for part 6.</p>
+<p>Alt plus 9=toggle mute on/off for part 7.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>3. Practice Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Alt plus shift plus L, orControl plus alt plus left/right arrow, followed by control plus shift plus enter=Return back to the Band/Chord window.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control.</p>
+<p>Note: the above 3 keystrokes simply execute and give direct access to specific controls within the Practice window dialog.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Tab=move forward through the dialog.</p>
+<p>Shift plus tab=move backwards through the dialog.</p>
+<p>Enter=do default action.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>4. Big Lyrics Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Control plus shift plus L, orControl plus alt plus left/right arrow, followed by control plus shift plus enter=Return back to the Band/Chord window.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>5. Notation Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Control plus W=return back to the Band/Chord window.</p>
+<p>Control plus alt plus left=cycle backwards through supported windows and modes.</p>
+<p>Control plus alt plus right=cycle forwards through supported windows and modes.</p>
+<p>Control plus alt plus enter=open the currently selected window or activate a mode.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control. E.g. activate the control, open the dialog, menu, toggle the state of a control etc.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>6. Event List Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Alt plus F4=close the Event List window and return back to the Notation window.</p>
+<p>Alt plus up arrow=cycle through what information you hear when moving through the event list. E.g. time only, notes only, all events etc.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Tab=move forward through the dialog.</p>
+<p>Shift plus tab=move backwards through the dialog.</p>
+<p>Left/right/up/down arrows and enter=do default action.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>7. Audio Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Control plus shift plus A=Return back to the Band/Chord window.</p>
+<p>Control plus alt plus left=cycle backwards through supported windows and modes.</p>
+<p>Control plus alt plus right=cycle forwards through supported windows and modes.</p>
+<p>Control plus alt plus enter=open the currently selected window or activate a mode.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control. E.g. activate the control, open the dialog, menu, toggle the state of a control etc.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>8. Audio/ACW, (Audio Chord Wizard) Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Control plus shift plus A=Return back to the Band/Chord window.</p>
+<p>Control plus alt plus left=cycle backwards through supported windows and modes.</p>
+<p>Control plus alt plus right=cycle forwards through supported windows and modes.</p>
+<p>Control plus alt plus enter=open the currently selected window or activate a mode.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control. E.g. activate the control, open the dialog, menu, toggle the state of a control etc.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h2>9. Lead Sheet Window Specific Keystrokes, (BIABAccess).</h2>
+<p>Jaws key plus T=current window location</p>
+<p>Alt plus W, or Control plus alt plus left/right arrow, followed by control plus shift plus enter=Return back to the Band/Chord window.</p>
+<p>Alt plus left=cycle backwards through supported controls within the current window.</p>
+<p>Alt plus right=cycle forwards through supported controls within the current window.</p>
+<p>Alt plus enter=activate the currently selected control. E.g. activate the control, open the dialog, menu, toggle the state of a control etc.</p>
+<p>Alt plus down arrow=Speak the hint for the currently selected control.</p>
+<p>Note: When requesting the hint for a control, you will hear either &quot;updated&quot; or &quot;not updated&quot;. This is to inform you if the hint information has been updated or not.</p>
+<p>If it has not been updated, then the previous hint for the last  requested control will be spoken. Also, it may take a few presses of this keystroke to read the hint in some cases, due to timing and UI availability of the hint text.</p>
+<p>For your information, most controls and options have hints, so be aware that you may need to activate this keystroke 2 or 3 times if you first get the &quot;not updated&quot; message. However, this isn&#x27;t usually the case.</p>
+<p>Control plus 1=announce the currently selected part.</p>
+<p>Control plus 2=Select the master track.</p>
+<p>Note: the following control plus 3 through to 9 keystrokes also announce&#x27;s the current track type, e.g. if it&#x27;s midi, a real track, audio, if it&#x27;s disabled  etc.</p>
+<p>Control plus 3=select part 1, default bass).</p>
+<p>Control plus 4=select part 2, default piano).</p>
+<p>Control plus 5=select part 3, default drums).</p>
+<p>Control plus 6=select part 4, default guitar).</p>
+<p>Control plus 7=select part 5, default strings).</p>
+<p>Control plus 8=select part 6, default melodist).</p>
+<p>Control plus 9=select part 7, default soloist).</p>
+<p>Alt plus shift plus right arrow=next help topic.</p>
+<p>Alt plus shift plus left arrow=prior help topic.</p>
+<p>Alt plus shift plus enter=press once to speak the selected help topic, press twice to view it in the virtual buffer.</p>
+<h1>BIAB Official Keystroke Help</h1>
+<h2>1. Quick Song Settings, (BIAB Official).</h2>
+<p>B E G I N Enter sets the beginning of the chorus to the current bar.</p>
+<p>C H O R U S E N D Enter sets the end of the chorus to the current bar.</p>
+<p>E N D Enter sets the end of the song to the current bar.</p>
+<p>T K C Enter sets the key signature to C. (T K B B Enter would set it to Bb.)</p>
+<p>T R C Enter transposes the song to key of C.</p>
+<p>T 1 2 5 Enter sets the tempo to 125.</p>
+<p>[ decreases the tempo by 5.</p>
+<p>] increases the tempo by 5.</p>
+<p>You can use hotkeys to set the time signature for the current bar.  Just type a time signature (4/4, 3/4, 2/4, or 1/4), and it will be entered to the current bar.</p>
+<p>Typing 0/4 clears the time signature from the current bar.</p>
+<h2>2. Placing Part Markers, (BIAB Official).</h2>
+<p>Move the highlight cell to the bar where you want to place the part marker. Then press the P key on the computer keyboard. Repeatedly pressing P scrolls through all available part markers.</p>
+<h2>3. Quick Copy, (BIAB Official).</h2>
+<p>K Enter copies the last 8 bars to the current location.</p>
+<p>By adding additional keys, you can specify the number of bars to copy.  For example,:</p>
+<p>K 1 2 , 3 would copy 12 bars from bar 3 to current location.</p>
+<p>There is a hotkey to insert bars at the current location.  For example:</p>
+<p>I N 8 Enter would insert 8 bars,</p>
+<p>or</p>
+<p>I N 4 Enter would insert 4 bars.</p>
+<p>There is also hotkeys to copy the preceeding bars and insert them to the current location.  For example:</p>
+<p>K I 8 Enter,</p>
+<p>or</p>
+<p>I K 8 Enter would copy the last 8 bars and insert them to the current location.</p>
+<p>By adding additional keys, you can specify the copy source location.  For example:</p>
+<p>I K 8 , 9 Enter,</p>
+<p>or</p>
+<p>K I 8 , 9 Enter</p>
+<p>would copy 8 bars from the bar 9 and insert them to the current location.</p>
+<p>I K K 8 , 9 Enter,</p>
+<p>or</p>
+<p>K K I 8 , 9 Enter would do the same, but launch the Copy Chord and/or Melody dialog, which allows you to choose what to copy.</p>
+<h2>4. Quick-Load Songs and Styles, (BIAB Official).</h2>
+<p>In chord entry mode (Chord Sheet or notation) type the word:</p>
+<p>&quot;song&quot; followed by a file name or partial file name  plus  Enter and the song will get loaded if it is in the current folder. For example:</p>
+<p>Typing &quot;bossa&quot; would load in the first song with bossa in the name AFTER the current song name in the current folder.</p>
+<p>To change to another folder type &quot;song&quot; followed by the full path and file name. For example:</p>
+<p>type song and then C:\bb\zzjazz.mg1&lt;Enter&gt; to load in that exact song file.</p>
+<p>Quick-load a style by typing &quot;style&quot; followed by a style name. For example:</p>
+<p>S T Y L E Z Z B O S S A Enter will load zzbossa.sty.</p>
+<h2>5. Muting Tracks, (BIAB Official).</h2>
+<p>Alt plus 2=Mute all tracks.</p>
+<p>Alt plus 3=Mute the Bass track.</p>
+<p>Alt plus 4=Mute the Piano track.</p>
+<p>Alt plus 5=Mute the Drums track.</p>
+<p>Alt plus 6=Mute the Guitar track.</p>
+<p>Alt plus 7=Mute the Strings track.</p>
+<p>Alt plus 8=Mute the Melody track.</p>
+<p>Alt plus 9=Mute the Soloist track.</p>
+<p>Alt plus 0=Mute the Thru track.</p>
+<h2>6. Soloing Tracks, (BIAB Official).</h2>
+<p>Alt plus 1 or Alt plus Shift plus Z=Solo the current track.</p>
+<p>Alt plus 2 then Alt plus 3=Solo the Bass track.</p>
+<p>Alt plus 2 then Alt plus 4=Solo the Piano track.</p>
+<p>Alt plus 2 then Alt plus 5=Solo the Drums track.</p>
+<p>Alt plus 2 then Alt plus 6=Solo the Guitar track.</p>
+<p>Alt plus 2 then Alt plus 7=Solo the Strings track.</p>
+<p>Alt plus 2 then Alt plus 8=Solo the Melody track.</p>
+<p>Alt plus 2 then Alt plus 9=Solo the Soloist track.</p>
+<p>Alt plus 2 then Alt plus 0=Solo the Thru track.</p>
+<h2>7. Selecting Tracks, (BIAB Official).</h2>
+<p>Ctrl plus F5= Switch to next track.</p>
+<p>Ctrl plus Shift plus F5=Switch to previous track.</p>
+<p>Ctrl plus 3=Select the Bass track.</p>
+<p>Ctrl plus 4=Select the Piano track.</p>
+<p>Ctrl plus 5=Select the Drums track.</p>
+<p>Ctrl plus 6=Select the Guitar track.</p>
+<p>Ctrl plus 7=Select the Strings track.</p>
+<p>Ctrl plus 8=Select the Melody track.</p>
+<p>Ctrl plus 9=Select the Soloist track.</p>
+<h2>8. Mixer Settings, (BIAB Official).</h2>
+<p>Ctrl plus Shift plus M=Open/Close the Mixer window.</p>
+<p>Ctrl plus Shift plus Q=Decrease the current tracks volume by 5.</p>
+<p>Ctrl plus Shift plus W=Increase the current tracks volume by 5</p>
+<p>Ctrl plus Shift plus E=Decrease the current tracks panning by 5.</p>
+<p>Ctrl plus Shift plus RIncrease the current tracks panning by 5</p>
+<p>Ctrl plus Shift plus T=Decrease the current tracks reverb by 5.</p>
+<p>Ctrl plus Shift plus Y=Increase the current tracks reverb by 5.</p>
+<p>Ctrl plus Alt plus Shift plus R=Set the current tracks volume.</p>
+<p>Ctrl plus Alt plus A=Decrease master volume by 5.</p>
+<p>Ctrl plus Alt plus S=Increase master volume by 5.</p>
+<p>Ctrl plus Alt plus D=Set master volume.</p>
+<p>Ctrl plus Alt plus Shift plus Q=Decrease all tracks volumes by 5.</p>
+<p>Ctrl plus Alt plus Shift plus W=Increase all tracks volumes by 5.</p>
+<p>Ctrl plus Alt plus Shift plus E=Set all tracks volumes.</p>
+<h2>9. Opening Files, (BIAB Official).</h2>
+<p>S S 4 Enter, F3, Alt plus Shift plus F3=Open song.</p>
+<p>S S 7 Enter, Ctrl plus Shift plus F8=Open the previous song (in alphabetical order).</p>
+<p>S S 8 Enter, Shift plus F8=Open the next song (in alphabetical order).</p>
+<p>S S 1 Enter, S S  Enter, Ctrl plus F3=Open song using the Song Picker.</p>
+<p>S S 2 Enter, Shift plus F3=Open song from favorite songs list.</p>
+<p>S S 3 Enter, Shift plus F3=Open song from recently played songs list.</p>
+<p>S S 6 Enter, Alt plus Shift plus F=Open song from favorite folders.</p>
+<p>Alt plus F3=Open song with melodies.</p>
+<p>S S 9 Enter=Open MIDI file.</p>
+<p>S S 13 Enter=Open Karaoke file.</p>
+<p>S S 1 0 Enter=Open audio file.</p>
+<p>S S 1 1 Enter=Find song.</p>
+<p>S S 1 2 Enter, S 9 Enter=Open song demo for the current style.</p>
+<p>S S 1 4 Enter =Open audio file and launch the Audio Chord Wizard.</p>
+<p>L L Enter =Open LyricLab file.</p>
+<p>S T E M S  Enter =Launch Stems - AI Audio Transcriber and Stem Splitter feature.</p>
+<p>N O T E S Enter, S S 1 6 Enter=Launch Notes - AI Audio Transcriber and Stem Splitter feature.</p>
+<h2>10. Opening Styles, (BIAB Official).</h2>
+<p>S 6 Enter, F9=Open style.</p>
+<p>S 7 Enter, Ctrl plus Alt plus Shift plus F8=Open the previous style (in alphabetical order).</p>
+<p>S 8 Enter, Alt plus Shift plus F8=Open the next style (in alphabetical order).</p>
+<p>S Enter, S 1 Enter, Ctrl plus F9=Open style using the StylePicker.</p>
+<p>S 4 Enter, Shift plus F9=Open style from the recently played styles list.</p>
+<p>S 5 Enter, Shift plus F9=Open style from the favorite styles list.</p>
+<p>S 2 Enter=Show the Best RealStyles list.</p>
+<p>S 3 Enter=Open the Song Titles Browser.</p>
+<p>S 1 0 Enter=Play audio demo for the current style.</p>
+<h2>11. Track Generation, (BIAB Official).</h2>
+<p>M Enter, F7=MultiPicker Library.</p>
+<p>R T Enter, R T 1 Enter=Select RealTracks.</p>
+<p>R T 2 Enter=Set RealTracks preferences.</p>
+<p>R T 3 Enter=Select Best RealTracks.</p>
+<p>R T 4 Enter=Select Best Chording RealTracks.</p>
+<p>R T 5 Enter=Select Best Soloist RealTracks.</p>
+<p>Ctrl plus F8=Auto generate part of RealTracks.</p>
+<p>Alt plus F8=Regenerate part of RealTracks (floating window).</p>
+<p>F8=Regenerate part of RealTracks (modal  dialog).</p>
+<p>R D Enter, R D 1 Enter=Select RealDrums (RealDrums Picker).</p>
+<p>R D 3 Enter=Select RealDrums (QuickList dialog).</p>
+<p>Ctrl plus Shift plus F6=Enable/Disable RealDrums.</p>
+<p>R D 2 Enter=Set RealDrums preferences.</p>
+<p>R L Enter=Select Loops.</p>
+<p>Shift plus F5=Select Melodist.</p>
+<p>Shift plus F4=Select Soloist.</p>
+<p>Shift plus F7=Refresh Melodist and Soloist.</p>
+<p>T Enter, Ctrl plus F7=Track Settings &amp; Actions</p>
+<h2>12. Saving Song, (BIAB Official).</h2>
+<p>Ctrl plus S, F2=Save song.</p>
+<p>Alt plus F2=Save song with patches.</p>
+<p>Alt plus Shift plus S=Save song to favorite folder.</p>
+<h2>13. Playing/Recording Song, (BIAB Official).</h2>
+<p>F4=Play song with generation.</p>
+<p>Spacebar=Play song from the current position with no generation.</p>
+<p>Ctrl plus Spacebar=Play song from the beginning with no generation.</p>
+<p>[Note: The Spacebar plays from the current position and Ctrl plus Spacebar plays from the beginning if &quot;Plays from current position (Ctrl plus Spacebar from start)&quot; is selected for the &quot;Spacebar&quot; setting in the Preference dialog (Options | Preference). These hotkeys will be opposite if &quot;Plays from start (Ctrl plus Spacebar from current position)&quot; is selected for this setting.]</p>
+<p>Ctrl plus F=Play song from any bar.</p>
+<p>Ctrl plus G=Play song from current bar.</p>
+<p>F10=Play and loop the highlighted area.</p>
+<p>Ctrl plus H=Pause/Resume playing song.</p>
+<p>Spacebar, Escape=Stop playing song.</p>
+<p>Ctrl plus R=Record MIDI.</p>
+<p>Ctrl plus Alt plus R=Record MIDI from any bar.</p>
+<h2>14. Looping/Practicing, (BIAB Official).</h2>
+<p>Ctrl plus ~=Open the Conductor window.</p>
+<p>Ctrl plus Shift plus D =Open the Drum Kit window.</p>
+<p>Ctrl plus Shift plus G =Open the Guitar window.</p>
+<p>Ctrl plus Shift plus N =Open the Big Piano window.</p>
+<p>Alt plus Shift plus L =Open the Practice window.</p>
+<p>Ctrl plus Shift plus J =Open the Ear Training window.</p>
+<p>NUMPAD 1=Toggle looping on/off.</p>
+<p>NUMPAD 2=Open Loop Section Settings dialog.</p>
+<p>Ctrl plus NUMPAD 1=Play with last chorus looped.</p>
+<p>Ctrl plus NUMPAD 2=Play with middle choruses looped.</p>
+<p>Ctrl plus NUMPAD 3=Play with middle and last choruses looped.</p>
+<p>Ctrl plus NUMPAD 4=Jump to last chorus.</p>
+<p>Ctrl plus NUMPAD 5=Jump to ending.</p>
+<p>Ctrl plus NUMPAD 7=Loop Notation screen.</p>
+<p>NUMPAD [DEL]=Advances the notation, lead sheet, and guitar window by one chord (group of notes).</p>
+<p>NUMPAD [INS]=Backs up the notation, lead sheet, and guitar window by one chord.</p>
+<p>L Enter =Play from the current bar and loop for 4 bars. (4 is settable in the Loop Section Settings dialog.)</p>
+<p>L 8 Enter =Play from the current bar and loop for 8 bars.</p>
+<p>L 8, 12 Enter =Play from bar 12 and loop for 8 bars.</p>
+<p>L 8, 12, 2 Enter =Play from bar 12 of chorus 2 and loop for 8 bars.</p>
+<h2>15. Editing Song, (BIAB Official).</h2>
+<p>Ctrl plus C=Copy.</p>
+<p>Ctrl plus X=Cut.</p>
+<p>Ctrl plus V=Paste.</p>
+<p>Ctrl plus Z=Undo.</p>
+<p>Shift plus Ctrl plus Z=Redo.</p>
+<p>Alt plus C=Copy From... To</p>
+<p>Alt plus K=Erase From... To</p>
+<p>Ctrl plus Shift plus V=Paste text to song(s).</p>
+<p>F5=Edit current bar options.</p>
+<p>Ctrl plus Alt plus T=Set tempo.</p>
+<p>Ctrl ==Set to normal speed.</p>
+<p>Ctrl -=Set to half speed.</p>
+<p>Ctrl plus N=Song Settings.</p>
+<p>Ctrl plus Shift plus B=Chord Builder.</p>
+<p>M M Enter, F6=Set MicroChords.</p>
+<p>Alt plus F5=Edit current chord options.</p>
+<p>Shift plus Enter=Preview the chord on the first beat of the current cell.</p>
+<p>Ctrl plus Shift plus Enter=Preview the chord on the second beat of the current cell.</p>
+<p>Ctrl plus Alt plus I=Import chords from MIDI file.</p>
+<p>I N T R O Enter=Auto-generate intro bars.</p>
+<p>Alt plus Shift plus T=Auto-generate a title.</p>
+<p>Ctrl plus Alt plus 1=Transpose the Melody track one octave down</p>
+<p>Ctrl plus Alt plus 2=Transpose the Melody track one octave up</p>
+<p>Ctrl plus Alt plus 3=Transpose the Soloist track one octave down</p>
+<p>Ctrl plus Alt plus 4=Transpose the Soloist track one octave up</p>
+<p>Ctrl plus Alt plus 5=Transpose song by one semitone down.</p>
+<p>Ctrl plus Alt plus 6=Transpose song by one semitone up.</p>
+<p>Ctrl plus Alt plus 7=Transpose song by a specified number of semitones.</p>
+<p>Alt plus F10=Select Melody harmony.</p>
+<p>Alt plus F11=Select Thru harmony.</p>
+<p>Ctrl plus F10=Select favorite Melody harmony.</p>
+<p>Ctrl plus F11=Select favorite Thru harmony.</p>
+<p>Shift plus F10=Allow Melody harmony.</p>
+<p>Shift plus F11=Allow Thru Harmony.</p>
+<p>Ctrl plus Alt plus E=Toggle Melody Embellisher.</p>
+<p>Ctrl plus Alt plus L=Melody Embellisher dialog.</p>
+<h2>16. Lyrics, (BIAB Official).</h2>
+<p>Ctrl plus L =Enter note-based lyrics.</p>
+<p>Ctrl plus Shift plus L =View lyrics in the Big Lyrics window.</p>
+<p>Ctrl plus Alt plus Shift plus L =View lyrics in the Lyric Document window.</p>
+<p>A I L Enter =Generate AI lyrics.</p>
+<h2>17. Notation Window, (BIAB Official).</h2>
+<p>Ctrl plus W=Toggle Notation and Chord Sheet windows.</p>
+<p>Ctrl plus O=Open the movable Notation window.</p>
+<p>Ctrl plus Alt plus N=Switch the notation modes.</p>
+<p>Alt plus W=Open the Lead Sheet window.</p>
+<p>Ctrl plus P=Print the lead sheet.</p>
+<p>Right Cursor=Move the time line forward.</p>
+<p>Left Cursor=Move the time line backward.</p>
+<p>N=Enter a note at the current time line.</p>
+<p>M=Add a note a third above the current note on the time line.</p>
+<p>R=Enter a rest at the current time line.</p>
+<p>Up Cursor=Change the pitch of the highlighted note by 1 semitone up.</p>
+<p>Down Cursor=Change the pitch of the highlighted note by 1 semitone down.</p>
+<p>Shift plus Left Cursor=Highlight the previous note from the time line</p>
+<p>Shift plus Right  Cursor=Highlight the next note from the time line.</p>
+<p>Ctrl plus Alt plus Left CursorChange the time of the highlighted note by -5 ticks. (pass the key through first with Jaws key plus 3 on the numbers row).</p>
+<p>Ctrl plus Alt plus Rightt Cursor=Change the time of the highlighted note by  plus 5 ticks. (pass the key through first with Jaws key plus 3 on the numbers row).</p>
+<h2>18. Piano Roll Window, (BIAB Official).</h2>
+<p>Ctrl plus A=Select the whole track.</p>
+<p>Ctrl plus C=Copy the selected MIDI to the clipboard.</p>
+<p>Ctrl plus X=Cut the selected MIDI.</p>
+<p>Ctrl plus V=Paste the copied MIDI to the current location and merges it with the existing MIDI.</p>
+<p>Delete=Delete the selected MIDI.</p>
+<p>plus  (plus)=Increase velocities of all selected MIDI by 1.</p>
+<p>Shift plus  plus =Increase velocities of all selected MIDI by 5.</p>
+<p>(minus)=Decrease velocities of all selected MIDI by 1</p>
+<p>Shift plus -=Decrease velocities of all selected MIDI by 5</p>
+<p>~ (tilde)=Randomize velocities of all selected MIDI by -1 to  plus 1.</p>
+<p>Shift plus ~=Randomize velocities of the selected MID by -5 to  plus 5.</p>
+<h2>19. Audio Edit Window, (BIAB Official).</h2>
+<p>Ctrl plus Shift plus A =Open the Audio Edit window.</p>
+<p>Home=Move the cursor to the beginning of the track.</p>
+<p>End=Move the cursor to the end of the track</p>
+<p>Shift plus Home=	Move the left cursor of the selected region to the beginning of the track</p>
+<p>Shift plus End=Move the right cursor to the end of the track</p>
+<p>Ctrl plus A=Select the whole track</p>
+<p>Ctrl plus C=Copy the selected region to the clipboard.</p>
+<p>Ctrl plus X=Cut the selected region of audio.</p>
+<p>Ctrl plus V=Paste the copied audio to the current location and overwrites the existing audio.</p>
+<p>Ctrl plus Shift plus V=Paste the copied audio to the current location and merges it with the existing audio.</p>
+<p>Delete=Erase the selected region of audio.</p>
+<p>Shift plus Delete=Delete the selected region of audio.</p>
+<h2>20. StyleMaker, (BIAB Official).</h2>
+<p>Alt plus F9=Open StyleMaker to edit a style.</p>
+<p>Ctrl plus Shift plus F9=Open StyleMaker to edit the current style.</p>
+<p>F1, Shift plus F1, Ctrl plus F1=Help.</p>
+<p>F2=Save style.</p>
+<p>Alt plus F2=Save style as ...</p>
+<p>R, F3=Record pattern.</p>
+<p>Spacebar, F4=Play pattern.</p>
+<p>F8=Play pattern on chord.</p>
+<p>F10=Edit pattern options.</p>
+<p>F6, Shift plus F6=Change tracks.</p>
+<p>Cursor Keys=Move around screen.</p>
+<p>Alt plus F4=Quit the StyleMaker.</p>
+<p>F5=[Drum Pattern Editor] Drum alternate notes.</p>
+<p>Z X C V B N M , . / =[Drum Pattern Editor] Drum note entry.</p>
+<p>F6=[Drum Pattern Editor] Time base.</p>
+<p>F10, Alt plus F4=[Drum Pattern Editor] Exit.</p>
+<h2>21. More hotkeys, (BIAB Official).</h2>
+<p>Ctrl plus T=Toggle normal/minimal toolbar modes.</p>
+<p>Ctrl plus Shift plus S=Plugin mode for DAW.</p>
+<p>Ctrl plus Alt plus Q=Send GM mode on message.</p>
+<p>Ctrl plus E=Preferences dialog.</p>
+<p>F12=Panic! All notes off.</p>
+<p>F1=Help.</p>
+<p>Ctrl plus F1=Help  Topic Search.</p>
+<p>Shift plus F1=Help  Introduction.</p>
+<p>/ Enter=Feature Browser.</p>
+<p>L O G Enter=Show the flash message log file (FlashMessageLog.txt).</p>
+<p>Alt plus F4=Quit the program.</p>
+</body>
+</html>

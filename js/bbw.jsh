@@ -43,7 +43,7 @@ WS_MINIMIZE = 0x20000000L,
 sBIABFW = "Band-in-a-Box for Windows",
 strBarSettingsSuppress = "Bar Settings:",
 sSpeakWhilePlaying = "SpeakWhilePlaying", ; used in the JCF file
-msgLoadedScriptInfo = "BIAB Access scripts V1.0 loaded, June 2026",
+msgLoadedScriptInfo = "BIAB Access scripts V1.0 loaded, July 2026",
 
 ; class names
 cChordWindow = "TCS",

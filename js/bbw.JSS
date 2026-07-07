@@ -1,5 +1,5 @@
 ; JAWS scripts for Band in a box 2026
-; written by Steve Spamer June 2026
+; written by Steve Spamer July 2026
 
  include "hjconst.jsh"
 include "hjglobal.jsh"
